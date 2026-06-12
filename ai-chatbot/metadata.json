@@ -1,0 +1,6 @@
+{
+  "name": "AI Chatbot",
+  "description": "An intelligent, responsive AI chatbot powered by Gemini 3.5 Flash with theme integration, elegant message rendering, prompt starters, and active session history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
